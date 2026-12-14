@@ -1,4 +1,22 @@
-# Runway
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="runway" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>A keeper that decides which payment streams to throttle when a treasury runs short, under a bounded on-chain mandate.</b></p>
+
+<p align="center">
+  <img alt="streams: Superfluid" src="https://img.shields.io/badge/streams-Superfluid-0369a1?style=for-the-badge&labelColor=1f2328">
+  <img alt="executes via: KeeperHub" src="https://img.shields.io/badge/executes%20via-KeeperHub-3a4048?style=for-the-badge&labelColor=1f2328">
+</p>
+
+<p align="center">
+  <a href="#the-agent-holds-a-mandate-not-the-keys">A mandate, not the keys</a> •
+  <a href="#it-has-actually-run">It has actually run</a> •
+  <a href="#running-it">Running it</a>
+</p>
 
 [![ci](https://github.com/Yoh5/runway/actions/workflows/ci.yml/badge.svg)](https://github.com/Yoh5/runway/actions/workflows/ci.yml)
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 435 170" width="435" height="170" role="img" aria-label="runway">
+  <title>runway</title>
+  <g transform="translate(0.0 0.0) scale(1.0)"><path d="M14 50 H146 M14 130 H146" stroke="#f2f2ee" stroke-width="10" stroke-linecap="round"/>
+  <path d="M14 90 H146" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="70" y="66" width="22" height="48" rx="6" fill="#0d1117" stroke="#38bdf8" stroke-width="6"/><path d="M81 66 V44 M68 44 h26" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/></g>
+  <rect x="180" y="48" width="230.8" height="74" rx="14" fill="#38bdf8"/>
+  <text x="200.0" y="102.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#0d1117" textLength="190.8" lengthAdjust="spacingAndGlyphs">runway</text>
+</svg>
